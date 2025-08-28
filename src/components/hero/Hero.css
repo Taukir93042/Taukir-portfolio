@@ -1,0 +1,67 @@
+.hero{
+  color: #fff;
+  margin: 50px 100px;
+ align-items: center;
+ display: flex;
+ justify-content: center;
+ flex-direction: column;
+ align-items: center;
+ padding: 30px 0;
+}
+.hero img{
+  width: 200px;
+  margin-bottom: 10px;
+
+}
+.hero h1{
+  max-width: 600px;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.hero h1 span{
+  color: #b923e1;
+}
+.hero p{
+  max-width: 650px;
+  text-align: center;
+  font-size: 16px;
+  color: #b1acac;
+  margin-bottom: 10px;
+}
+.hero-btn{
+  display: flex;
+  gap: 30px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.contact-with-me{
+  background: linear-gradient(267deg,#da7c25 0.36%, #b923e1);
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 50px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.my-resume{
+ 
+ border: 2px solid #b415ff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 50px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.my-resume:hover{
+  border: 2px solid #fff;
+}
+.profile_image{
+   display: flex;
+   justify-content: center;
+   border-radius: 50%;
+   height: 200px;
+  margin: auto;
+  
+}
